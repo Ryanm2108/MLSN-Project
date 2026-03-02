@@ -1,0 +1,24 @@
+Software Engineer
+
+Required Qualifications
+- Experience building web applications and backend APIs
+- Strong knowledge of Python, Flask, SQL, and React
+- Familiarity with Docker and cloud deployment
+- Ability to work across engineering teams to ship platform features
+- Experience improving application performance and scalability
+
+Preferred Qualifications
+- Experience with analytics dashboards
+- Experience with REST APIs and customer-facing products
+
+Skills Needed
+Python
+Flask
+SQL
+React
+Docker
+Cloud deployment
+Backend APIs
+Web applications
+Application performance
+Software engineering

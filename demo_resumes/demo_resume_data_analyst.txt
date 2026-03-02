@@ -1,0 +1,50 @@
+Name: Maya Chen
+Headline: Data Analyst
+Contact: Seattle, WA | maya.chen@email.com | github.com/mayachen | linkedin.com/in/mayachen
+
+Summary
+Data analyst with experience in SQL, Python, Tableau, Excel, dashboard creation, KPI tracking, and business reporting. Comfortable cleaning data, identifying trends, and presenting insights to business teams.
+
+Experience
+Data Analytics Intern | BrightMetrics | Jun 2025 - Sep 2025
+- Built Tableau dashboards for KPI tracking and executive reporting.
+- Used SQL and Python for data cleaning, analysis, and business reporting workflows.
+- Automated Excel reports for weekly reviews and trend analysis across operations and marketing data.
+- Partnered with business stakeholders to present actionable insights and improve decision-making.
+
+Projects
+Sales Insights Dashboard
+- Created a Tableau dashboard to track revenue, conversion, and campaign performance.
+- Used Python and SQL to clean data sources and generate reporting metrics.
+
+Skills
+SQL, Python, Tableau, Excel, Data Visualization, Dashboard Creation, KPI Tracking, Reporting, Data Cleaning, Business Analysis
+
+Education
+B.S. Statistics | University of Washington | Expected Jun 2027
+
+Suggested Job Description
+Data Analyst
+
+Required Qualifications
+- Experience with SQL, Python, Tableau, and Excel
+- Strong data visualization and dashboard creation skills
+- Experience with KPI tracking and business reporting
+- Ability to clean, analyze, and interpret business data
+- Strong communication and analytical skills
+
+Preferred Qualifications
+- Experience working with operations or marketing data
+- Experience identifying trends and presenting insights
+
+Skills Needed
+SQL
+Python
+Tableau
+Excel
+Data visualization
+Dashboard creation
+KPI tracking
+Reporting
+Data cleaning
+Business analysis

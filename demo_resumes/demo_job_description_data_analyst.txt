@@ -1,0 +1,24 @@
+Data Analyst
+
+Required Qualifications
+- Experience with SQL, Python, Tableau, and Excel
+- Strong data visualization and dashboard creation skills
+- Experience with KPI tracking and business reporting
+- Ability to clean, analyze, and interpret business data
+- Strong communication and analytical skills
+
+Preferred Qualifications
+- Experience working with operations or marketing data
+- Experience identifying trends and presenting insights
+
+Skills Needed
+SQL
+Python
+Tableau
+Excel
+Data visualization
+Dashboard creation
+KPI tracking
+Reporting
+Data cleaning
+Business analysis
